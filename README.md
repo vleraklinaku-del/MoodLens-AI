@@ -58,8 +58,19 @@ Public cloud deployment is currently pending.
 - Orges Rysha
 - Ari Bicaj
 
-Individual contributions will be documented based
-on the work completed by each team member.
+## CONTRIBUTIONS
+
+- Vlera Klinaku: Python application development,
+  AI model integration, and Gradio interface design.
+
+- Orges Rysha: Dockerfile development, model
+  packaging, containerization, and Docker Hub publishing.
+
+- Ari Bicaj: Safety and privacy implementation,
+  application testing, GitHub management, and documentation.
+
+All team members collaborated on cloud deployment
+attempts, troubleshooting, and presentation preparation.
 
 ## Course Information
 
