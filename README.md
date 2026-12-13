@@ -49,8 +49,11 @@ the detected emotions and confidence scores.
 
 ## Cloud Deployment
 
-The application is packaged as a Docker image.
-Public cloud deployment is currently pending.
+MoodLens AI is successfully deployed on Render and is publicly accessible.
+
+Live application: https://moodlens-ai-2gqo.onrender.com/
+
+The application runs on a CPU using Docker and provides a Gradio interface for emotion classification.
 
 ## CONTRIBUTIONS
 
